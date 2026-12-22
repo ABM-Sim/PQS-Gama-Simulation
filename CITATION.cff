@@ -8,7 +8,8 @@ authors:
     orcid: "https://orcid.org/0009-0005-2535-0255"
     affiliation: "Friedrich Schiller University Jena"
 version: "2.36"
-# doi: 10.5281/zenodo.XXXXXXXX   <- DOI of the v2.36 record: fill in and remove the leading "# "
+doi: 10.5281/zenodo.25521468
+date-released: "2026-12-22"
 license: MIT
 repository-code: "https://github.com/ABM-Sim/PQS-Gama-Simulation"
 keywords:

@@ -846,7 +846,7 @@
 *       near-identical-experiment-block pattern already proven safe elsewhere in this model
 *       (Scenario 1D's 11 experiments, Scenario 6's 27), rather than depending on an untested
 *       XML-level per-invocation parameter injection mechanism.
-* v2.29 Independence diagnostics, prompted by the desk rejection at Decision Analytics Journal and
+* v2.29 Independence diagnostics, prompted by feedback on an earlier manuscript and by
 *       an analysis of the archived v2.28 output. Across the 20 Scenario_1I invocations, replicates
 *       cluster strongly by invocation: the share of runs in which large organisations finish first
 *       ranges from 0.27 to 0.97 (binomial sd under independence approx. 0.09, observed 0.25;
@@ -883,7 +883,7 @@
 *           gov_budget_per_org x number of organisations is split equally across all organisations
 *           ("uniform") or across SMEs only ("sme"). Each recipient's gov_fin and fin_matching are
 *           shifted up by its share. This replaces weight scaling of symmetric noise, which only
-*           widened the spread of dispositions (point raised by the DAJ associate editor). The old
+*           widened the spread of dispositions (point raised in the feedback on an earlier manuscript). The old
 *           gov_subsidy_amount / weight mechanism is untouched and stays at its defaults here.
 *       (4) scenario_label and world_seed are appended to the group-milestone, trajectory and
 *           init-snapshot files; the init snapshot now has readable column names.

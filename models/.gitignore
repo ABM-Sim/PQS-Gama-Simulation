@@ -1,0 +1,14 @@
+# simulation output (archived on Zenodo, not in the repository)
+*.csv
+!includes/**/*.csv
+*.rar
+*.zip
+results*/
+Results/
+output*/
+# GAMA / Eclipse workspace files
+.metadata/
+.settings/
+snapshot/
+# headless crash logs
+hs_err_pid*.log

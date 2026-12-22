@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/DOI/CODE_DOI.svg)](https://doi.org/CODE_DOI)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23859765.svg)](https://doi.org/10.5281/zenodo.23859765)
 
 # PQS-Gama-Simulation
 
@@ -87,12 +87,18 @@ be removed when reading the files.
 
 ## Data and analysis
 
-The simulation output of all 25,100 runs and the analysis scripts are archived on Zenodo:
-https://doi.org/DATA_DOI
+The simulation output of all 25,100 runs of v2.36 and of the earlier versions since v2.3, and the analysis
+scripts, are archived on Zenodo:
+https://doi.org/10.5281/zenodo.25521576
 
 ## Citation
 
-Please cite the model using the metadata in `CITATION.cff`.
+Please cite the version you used. For v2.36 (metadata in `CITATION.cff`):
+
+Dubberstein, D. (2026). PQS-Gama-Simulation: Agent-based model of the diffusion of post-quantum-safe encryption
+(Version v2.36) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25521468
+
+The DOI at the top of this page covers all versions and leads to the latest one.
 
 Concept: Schindler, P., & Dubberstein, D. (2023). Concept of an agent-based simulation of the spread of
 quantum computer-safe encryption measures. In Proceedings of the 15th International Conference on
