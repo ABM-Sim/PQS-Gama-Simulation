@@ -1,12 +1,14 @@
 cff-version: 1.2.0
 message: "If you use this model, please cite it as below."
-title: "PQS-Gama-Simulation: agent-based model of the diffusion of post-quantum-safe encryption"
+title: "PQS-Gama-Simulation: Agent-based model of the diffusion of post-quantum-safe encryption"
 type: software
 authors:
   - family-names: Dubberstein
     given-names: Dario
-    affiliation: "Friedrich-Schiller-University Jena"
-version: "2.28"
+    orcid: "https://orcid.org/0009-0005-2535-0255"
+    affiliation: "Friedrich Schiller University Jena"
+version: "2.36"
+# doi: 10.5281/zenodo.XXXXXXXX   <- DOI of the v2.36 record: fill in and remove the leading "# "
 license: MIT
 repository-code: "https://github.com/ABM-Sim/PQS-Gama-Simulation"
 keywords:
@@ -15,3 +17,4 @@ keywords:
   - BDI
   - innovation diffusion
   - post-quantum cryptography
+  - SME

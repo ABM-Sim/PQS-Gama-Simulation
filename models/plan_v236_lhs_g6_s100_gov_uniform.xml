@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Experiment_plan>
+    <Simulation id="0" sourcePath="bdi-hierarchy-reworked_v2.36.gaml" experiment="V236_LHS_G6_S100_GovUniform" finalStep="5000">
+    </Simulation>
+</Experiment_plan>
